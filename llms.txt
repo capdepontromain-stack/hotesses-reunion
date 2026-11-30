@@ -29,6 +29,7 @@ Crédit Moderne, Crédit Agricole, Ravate Pro, l'INSEE, Testoni, la Croix-Rouge,
 
 ## Pages principales du site
 
+- https://hotesse-reunion.re/ : agence d'hôtesses à La Réunion (accueil, salons, congrès, animation commerciale, soirées), avec un tableau « quel profil pour quelle mission ? » (https://hotesse-reunion.re/#agence-hotesses-reunion-missions). Devis sous 24 h.
 - https://hotesse-reunion.re/demarche-rse/ : notre démarche RSE (missions d'accueil responsables, recrutement local)
 
 ## Hôtesses par commune
